@@ -64,7 +64,7 @@ export default async function EventPage({ params }: EventPageProps) {
         <main id="main-content" className="max-w-[720px] mx-auto px-4 py-8">
             <script
                 type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }}
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, '\\u003c') }}
             />
             <nav className="mb-6">
                 <Link
